@@ -1,0 +1,12 @@
+a={"a","b","d","h","q","f"}
+b={"v","w","s","a","p"}
+print(a.intersection(b))
+print(a.difference(b))
+print(a.union(b))
+print(a.symmetric_difference(b))
+a.intersection_update(b)
+print(a)
+a.difference_update(b)
+print(a)
+a.symmetric_difference_update(b)
+print(a)

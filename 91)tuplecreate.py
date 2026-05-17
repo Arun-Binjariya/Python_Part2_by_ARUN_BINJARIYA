@@ -1,0 +1,12 @@
+a=(1,2,3,4,5)
+b=(6,)
+c="a",
+d="a","b","c"
+print(a)
+print(b)
+print(c)
+print(d)
+print(type(a))
+print(type(b))
+print(type(c))
+print(type(d))

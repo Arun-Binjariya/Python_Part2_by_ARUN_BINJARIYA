@@ -1,0 +1,11 @@
+a={"q","s",4,9,"a","c",93}
+print(a)
+print(type(a))
+a.add("v")
+print(a)
+a.pop()
+print(a)
+a.remove(4)
+print(a)
+a.discard("c")
+print(a)

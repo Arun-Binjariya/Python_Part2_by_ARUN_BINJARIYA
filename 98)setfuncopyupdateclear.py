@@ -1,0 +1,10 @@
+a={"s","c","a","p",2,4,3,1,5,"t"}
+print(a)
+print(type(a))
+y=a.copy()
+print(y)
+b={2,8,5,3,44,88}
+a.update(b)
+print(a)
+a.clear()
+print(a)

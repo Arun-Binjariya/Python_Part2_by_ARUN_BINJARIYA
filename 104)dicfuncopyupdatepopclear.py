@@ -1,0 +1,10 @@
+student={"name":"arun","age":22,"city":"jodhpur","class":"3rd_year","rollno.":"23EBUCS012"}
+print(student)
+z=student.update({"section":"a"})
+print(z)
+d=student.copy()
+print(d)
+student.pop("age")
+print(student)
+student.clear()
+print(student)
